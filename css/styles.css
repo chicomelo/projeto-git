@@ -86,10 +86,7 @@ main {
   gap: 16px;
 }
 .card {
-  background: var(--card);
-  border: 1px solid #22283b;
-  border-radius: 14px;
-  overflow: hidden;
+  text-decoration: none;
 }
 .card img {
   width: 100%;
@@ -98,7 +95,6 @@ main {
   object-fit: cover;
 }
 .card-body {
-  padding: 10px;
 }
 .title {
   font-size: 14px;
@@ -132,7 +128,7 @@ main {
   text-align: center;
 }
 .skeleton {
-  background: #1d2333;
+  background: #e6e6e6;
   border-radius: 10px;
   height: 260px;
   animation: pulse 1.2s infinite ease-in-out;
