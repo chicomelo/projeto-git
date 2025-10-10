@@ -6,11 +6,6 @@ function buildImage(path, size = IMG_SIZE) {
   return path ? `${IMG_BASE}/${size}${path}` : "img/placeholder-poster.png";
 }
 
-function truncate(text, n = 120) {
-  if (!text) return "";
-  return text.length > n ? text.slice(0, n - 1) + "…" : text;
-}
-
 async function fetchJson(endpoint, params = {}) {
   const url = new URL(API_BASE + endpoint);
 
@@ -37,7 +32,7 @@ function getMoviesByCategory(cat = "popular", page = 1) {
   };
   return fetchJson(map[cat] || map.popular, { page });
 }
-
+console.log(TMDB_API_KEY);
 function getSeriesByCategory(cat = "popular", page = 1) {
   const map = {
     popular: "/tv/popular",
@@ -45,6 +40,24 @@ function getSeriesByCategory(cat = "popular", page = 1) {
     on_the_air: "/tv/on_the_air",
   };
   return fetchJson(map[cat] || map.popular, { page });
+}
+
+function getMovieGenre() {
+  return fetchJson(`/genre/movie/list`, {});
+}
+
+async function getMovieGenreById(id) {
+  const generos = await getMovieGenre();
+  return generos.genres.find((item) => item.id === id);
+}
+
+function getTvGenre() {
+  return fetchJson(`/genre/tv/list`, {});
+}
+
+async function getTvGenreById(id) {
+  const generos = await getTvGenre();
+  return generos.genres.find((item) => item.id === id);
 }
 
 function getDetails(type, id) {
@@ -56,9 +69,10 @@ function getCredits(type, id) {
 
 window.API = {
   buildImage,
-  truncate,
   getMoviesByCategory,
   getSeriesByCategory,
   getDetails,
   getCredits,
+  getMovieGenreById,
+  getTvGenreById,
 };
