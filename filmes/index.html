@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hannah Movies - Filmes</title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css" />
+    <link rel="stylesheet" href="../css/styles.css" />
+
+    <link rel="icon" type="image/png" href="../favicon.png" />
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="navbar-brand" href="../"
+          ><img src="../images/logo-hannah-movies.png" width="124"
+        /></a>
+        <nav class="nav">
+          <a href="../">Home</a>
+          <div class="dropdown">
+            <button class="dropbtn">Filmes ▾</button>
+            <div class="dropdown-content">
+              <a href="../filmes/index.html?cat=popular">Populares</a>
+              <a href="../filmes/index.html?cat=top_rated"
+                >Mais bem avaliados</a
+              >
+              <a href="../filmes/index.html?cat=now_playing">Lançamentos</a>
+            </div>
+          </div>
+          <div class="dropdown">
+            <button class="dropbtn">Séries ▾</button>
+            <div class="dropdown-content">
+              <a href="../series/index.html?cat=popular">Populares</a>
+              <a href="../series/index.html?cat=top_rated"
+                >Mais bem avaliadas</a
+              >
+              <a href="../series/index.html?cat=on_the_air">No ar</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      <section class="section" id="filmes-populares">
+        <h2>Filmes</h2>
+        <div class="grid" data-role="grid-filmes-populares"></div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <small
+          >© 2025 – Hannah Movies - Catálogo de Filmes e Séries (TMDb)</small
+        >
+      </div>
+    </footer>
+
+    <script src="../js/jquery-3.7.1.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

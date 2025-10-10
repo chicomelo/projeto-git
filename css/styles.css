@@ -14,10 +14,7 @@ body {
   background: var(--bg);
   color: var(--fg);
 }
-.container {
-  width: min(1100px, 92vw);
-  margin: 0 auto;
-}
+
 .site-header {
   background: #f0f0f0;
 }
