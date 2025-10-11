@@ -49,13 +49,13 @@
           <div>
             <div class="genero-wrap" id="genero"></div>
             <h1 id="titulo" class="titulo"></h1>
-            <p id="sinopse" class="sinopse"></p>
+            <p id="sinopse" class="sinopse" aria-live="polite"></p>
             <p class="meta" id="meta"></p>
 
-            <h3 class="sub-titulo">Elenco principal</h3>
-            <ul id="elenco"></ul>
+            <h2 class="sub-titulo">Elenco principal</h3>
+            <ul id="elenco" role="list" aria-label="Elenco principal"></ul>
 
-            <a href="#" onclick="history.back(); return false;" class="btn"
+            <a href="#" id="voltar" role="list" aria-label="Elenco principal" onclick="history.back(); return false;" class="btn"
               >Voltar</a
             >
           </div>
