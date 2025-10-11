@@ -41,9 +41,25 @@
       </div>
     </header>
     <main class="container">
-      <section class="section" id="filmes-populares">
-        <h2>Detalhes</h2>
-        <div class="grid" data-role="grid-filmes-populares"></div>
+      <section class="section" id="detalhe">
+        <div id="detalhe-wrap">
+          <div class="post-img">
+            <div class="skeleton"></div>
+          </div>
+          <div>
+            <div class="genero-wrap" id="genero"></div>
+            <h1 id="titulo" class="titulo"></h1>
+            <p id="sinopse" class="sinopse"></p>
+            <p class="meta" id="meta"></p>
+
+            <h3 class="sub-titulo">Elenco principal</h3>
+            <ul id="elenco"></ul>
+
+            <a href="#" onclick="history.back(); return false;" class="btn"
+              >Voltar</a
+            >
+          </div>
+        </div>
       </section>
     </main>
     <footer class="site-footer">
@@ -56,6 +72,8 @@
 
     <script src="../js/jquery-3.7.1.min.js"></script>
     <script src="../js/bootstrap.min.js"></script>
-    <script src="../js/main.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/api.js"></script>
+    <script src="../js/detalhe.js"></script>
   </body>
 </html>

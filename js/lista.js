@@ -76,7 +76,7 @@ $(function () {
 
         const poster = API.buildImage(item.poster_path);
         const overview = item.overview;
-        const href = `detalhe.html?id=${item.id}&type=${type}`;
+        const href = `../detalhe/?id=${item.id}&type=${type}`;
 
         grid.append(`
           <div class="col-12 col-md-4 col-lg-3">
