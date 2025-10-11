@@ -279,3 +279,17 @@ main {
 #detalhe-wrap .btn:hover {
   background-color: #1e5ab9;
 }
+
+.visually-hidden,
+.sr-only {
+  position: absolute !important;
+  height: 1px; width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap;
+}
+
+:focus {
+  outline: 3px solid #005fcc;
+  outline-offset: 2px;
+}

@@ -15,22 +15,24 @@
         <a class="navbar-brand" href="index.html"
           ><img src="images/logo-hannah-movies.png" width="124"
         /></a>
+        <!-- H1 visualmente escondido -->
+        <h1 class="visually-hidden">Hannah Movies — Catálogo de Filmes e Séries</h1>
         <nav class="nav">
           <a href="index.html">Home</a>
           <div class="dropdown">
-            <button class="dropbtn">Filmes ▾</button>
-            <div class="dropdown-content">
-              <a href="filmes/index.html?cat=popular">Populares</a>
-              <a href="filmes/index.html?cat=top_rated">Mais bem avaliados</a>
-              <a href="filmes/index.html?cat=now_playing">Lançamentos</a>
+            <button class="dropbtn" aria-haspopup="true" aria-expanded="false" aria-controls="filmes-menu">Filmes ▾</button>
+            <div id="filmes-menu" class="dropdown-content" role="menu" aria-label="Menu Filmes">
+              <a href="filmes/index.html?cat=popular" tabindex="0">Populares</a>
+              <a href="filmes/index.html?cat=top_rated" tabindex="0">Mais bem avaliados</a>
+              <a href="filmes/index.html?cat=now_playing" tabindex="0">Lançamentos</a>
             </div>
           </div>
           <div class="dropdown">
-            <button class="dropbtn">Séries ▾</button>
-            <div class="dropdown-content">
-              <a href="series/index.html?cat=popular">Populares</a>
-              <a href="series/index.html?cat=top_rated">Mais bem avaliadas</a>
-              <a href="series/index.html?cat=on_the_air">No ar</a>
+            <button class="dropbtn" aria-haspopup="true" aria-expanded="false" aria-controls="series-menu">Séries ▾</button>
+            <div id="series-menu" class="dropdown-content" role="menu" aria-label="Menu Séries">
+              <a href="series/index.html?cat=popular" tabindex="0">Populares</a>
+              <a href="series/index.html?cat=top_rated" tabindex="0">Mais bem avaliadas</a>
+              <a href="series/index.html?cat=on_the_air" tabindex="0">No ar</a>
             </div>
           </div>
         </nav>
