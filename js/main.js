@@ -23,7 +23,7 @@ $(async function () {
         <div class="col-12 col-md-4 col-lg-3">
           <a
             class="card"
-            href="../detalhe/?id=${item.id}&type=movie"
+            href="detalhe/?id=${item.id}&type=movie"
             title="${item.title}"
           >
             <div class="thumb">
@@ -58,7 +58,7 @@ $(async function () {
         <div class="col-12 col-md-4 col-lg-3">
           <a
             class="card"
-            href="../detalhe/?id=${item.id}&type=tv"
+            href="detalhe/?id=${item.id}&type=tv"
             title="${item.title}"
           >
             <div class="thumb">

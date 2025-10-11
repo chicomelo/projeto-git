@@ -152,7 +152,7 @@ main {
   padding: 20px;
 }
 
-.card .card-content .genero {
+.genero {
   margin: 0;
   background-color: #eeeeee;
   display: inline-block;
@@ -208,5 +208,74 @@ main {
 }
 
 #btn-mais:hover {
+  background-color: #1e5ab9;
+}
+
+#detalhe-wrap .post-img {
+  height: 360px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+#detalhe-wrap .post-img img {
+  max-width: 100%;
+  inset: 0;
+}
+
+#detalhe-wrap .skeleton {
+  height: 360px;
+}
+
+#detalhe-wrap .genero-wrap {
+  display: flex;
+  gap: 8px;
+  margin: 24px 0 16px 0;
+}
+
+#detalhe-wrap .genero-wrap .genero {
+  font-size: 14px;
+  padding: 5px 21px;
+}
+
+#detalhe-wrap .titulo {
+  margin: 0;
+  margin: 0 0 16px 0;
+  font-size: 32px;
+  color: #151826;
+}
+
+#detalhe-wrap .sinopse {
+  color: #3d3d3d;
+  font-size: 14px;
+}
+
+#detalhe-wrap .meta {
+  color: #3d3d3d;
+  font-size: 14px;
+}
+
+#detalhe-wrap .meta b {
+  color: #0f1115;
+}
+
+#detalhe-wrap .sub-titulo {
+  font-size: 18px;
+  color: #0f1115;
+}
+
+#detalhe-wrap #elenco {
+  padding-left: 18px;
+  margin: 8px 0 24px 0;
+  font-size: 14px;
+}
+
+#detalhe-wrap .btn {
+  padding: 8px 32px;
+  border-radius: 30px;
+  color: #fff;
+  font-size: 14px;
+}
+
+#detalhe-wrap .btn:hover {
   background-color: #1e5ab9;
 }
