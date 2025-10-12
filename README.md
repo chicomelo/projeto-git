@@ -26,11 +26,6 @@ Aplicacao web estatica que consome a API do The Movie Database (TMDb) para exibi
 ## Como executar localmente
 
 - Opcao rapida: abra `index.html` diretamente no navegador (Ctrl+O / File > Open).
-- Opcao recomendada: sirva o projeto com um servidor estatico, por exemplo:
-  ```bash
-  npx serve .
-  ```
-  Em seguida acesse o endereco indicado, normalmente `http://localhost:3000`.
 
 ## Estrutura de pastas
 
@@ -40,10 +35,3 @@ Aplicacao web estatica que consome a API do The Movie Database (TMDb) para exibi
 - `js/`: scripts da aplicacao (`api.js`, `main.js`, `lista.js`, `detalhe.js`) e dependencias (`jquery`, `bootstrap`). Arquivo `config.js` guarda a API key.
 - `css/`: estilos personalizados (`styles.css`) e Bootstrap.
 - `images/`: logotipo e assets utilizados no layout.
-
-## Funcionalidades
-
-- Carrega filmes e series populares assim que a pagina inicial abre.
-- Permite navegar por categorias especificas de filmes e series, com botao "Carregar mais".
-- Exibe detalhes completos de um titulo, incluindo generos, sinopse, avaliacao media, data de lancamento/exibicao e elenco principal.
-- Skeletons garantem feedback visual enquanto os dados sao buscados.
